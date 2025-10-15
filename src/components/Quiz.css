@@ -1,0 +1,103 @@
+.quiz-container {
+  position: relative;
+  max-width: 360px;
+  height: 740px;
+  margin: auto;
+  margin-top: 10px;
+  border: 1px solid;
+  border-color: black;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.personal-information {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.progress-container {
+  height: 8px;
+  background-color: #e0e0e0;
+  transition: width 0.3s ease;
+  margin-bottom: 20px;
+  border-radius: 35px;
+}
+
+.progress-bar {
+  height: 8px;
+  transition: width 0.3s ease;
+  margin-bottom: 20px;
+  border-radius: 35px;
+}
+
+.question {
+  text-align: center;
+}
+
+.anwers-container {
+  margin-bottom: 8px;
+}
+label {
+  cursor: pointer;
+  display: block;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+input {
+  margin-right: 16px;
+}
+
+input[type="radio"] {
+  transform: scale(1.5);
+  filter: hue-rotate(220deg);
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 700px;
+  width: 360px;
+}
+
+button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button[disabled] {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.message-container {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 350px;
+  width: 360px;
+}
+.button-container2 {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 700px;
+  width: 360px;
+}
+
+.menu {
+  height: 56px;
+  cursor: pointer;
+}
+
+.menu-icon {
+  width: 25px;
+  height: 30px;
+}
